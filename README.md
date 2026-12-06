@@ -100,7 +100,7 @@ Chi tiết các bước Kruskal-Wallis xem trong `InferentialStatistics/KruskalW
 
 | Họ và tên | MSSV |
 |---|---|
-| Nguyễn Trần Minh Khoa (nhóm trưởng) | 2510330 |
+| Nguyễn Trần Minh Khoa | 2510330 |
 | Huỳnh Thanh Hòa | 2510306 |
 | Nguyễn Nguyên Hưng | 2411365 |
 | Vũ Đức Dũng | 2510056 |
